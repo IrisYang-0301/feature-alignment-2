@@ -1,0 +1,32 @@
+{
+  "alignment_features": [
+    "annual_inc",
+    "dti",
+    "loan_amnt",
+    "installment",
+    "revol_bal",
+    "delinq_2yrs",
+    "pub_rec",
+    "pub_rec_bankruptcies",
+    "inq_last_6mths",
+    "revol_util",
+    "open_acc",
+    "total_acc",
+    "emp_length",
+    "credit_history_years",
+    "purpose"
+  ],
+  "traditional_features": [
+    "grade",
+    "sub_grade",
+    "int_rate",
+    "home_ownership",
+    "verification_status",
+    "term",
+    "application_type",
+    "disbursement_method"
+  ],
+  "text_features": [
+    "desc"
+  ]
+}

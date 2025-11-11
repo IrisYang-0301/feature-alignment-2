@@ -1,0 +1,2 @@
+model_name,features_count,features_list,auc,training_time_seconds,train_samples,test_samples,default_rate
+Baseline,21,"['loan_amnt', 'int_rate', 'installment', 'annual_inc', 'dti', 'delinq_2yrs', 'inq_last_6mths', 'open_acc', 'pub_rec', 'revol_bal', 'revol_util', 'total_acc', 'emp_length', 'credit_history_years', 'grade_encoded', 'purpose_encoded', 'home_ownership_encoded', 'verification_status_encoded', 'term_encoded', 'application_type_encoded', 'disbursement_method_encoded']",0.6946924916372235,0.38924694061279297,27623,6906,0.146253873555562
